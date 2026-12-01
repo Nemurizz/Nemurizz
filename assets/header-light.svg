@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 164" width="860" height="164" role="img" aria-label="NEMURI — Persona 3 Reload x Portable Dark Hour Profile">
+  <defs>
+    <linearGradient id="hudGrad-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07142E"/>
+      <stop offset="56%" stop-color="#0037B8"/>
+      <stop offset="86%" stop-color="#0055FF"/>
+      <stop offset="100%" stop-color="#9E1452"/>
+    </linearGradient>
+    <linearGradient id="subBar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07142E"/>
+      <stop offset="68%" stop-color="#0037B8"/>
+      <stop offset="90%" stop-color="#9E1452"/>
+      <stop offset="100%" stop-color="#FF2E78"/>
+    </linearGradient>
+    <linearGradient id="dualSlash-light" gradientUnits="userSpaceOnUse" x1="2" y1="0" x2="360" y2="0">
+      <stop offset="0%" stop-color="#38EEFF" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#FF2E78" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FF2E78" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .name-ghost-b { font-family: 'Arial Black', 'Impact', 'Segoe UI Black', ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 55px; font-weight: 900; font-style: italic; letter-spacing: 3px; fill: none; stroke: #00D4FF; stroke-width: 1.4; opacity: 0.36; }
+      .name-ghost-p { font-family: 'Arial Black', 'Impact', 'Segoe UI Black', ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 55px; font-weight: 900; font-style: italic; letter-spacing: 3px; fill: none; stroke: #FF2E78; stroke-width: 1.1; opacity: 0.28; }
+      .name-main { font-family: 'Arial Black', 'Impact', 'Segoe UI Black', ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 54px; font-weight: 900; font-style: italic; letter-spacing: 3px; fill: #07142E; }
+      .jp-tag { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 3.5px; fill: #FFFFFF; }
+      .hud-label { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 9.5px; font-weight: 700; letter-spacing: 1.8px; fill: #FF75AB; }
+      .hud-clock { font-family: 'Arial Black', 'Impact', 'Segoe UI Black', ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 28px; font-weight: 900; font-style: italic; letter-spacing: 1.5px; fill: #FFFFFF; }
+      .hud-hw { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 9.5px; font-weight: 700; letter-spacing: 1.4px; fill: #E0F7FF; opacity: 0.92; }
+      .sub-text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.8px; fill: #FFFFFF; }
+      .sep-b { fill: #38EEFF; }
+      .sep-p { fill: #FF75AB; }
+      .ver-tag { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 9.2px; font-weight: 700; letter-spacing: 1.6px; fill: #FFFFFF; }
+      .quote { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; font-size: 11.5px; font-weight: 500; letter-spacing: 0.5px; fill: #5A6C96; }
+      .bub1 { animation: floatA 5.2s ease-in-out infinite; }
+      .bub2 { animation: floatB 6.8s ease-in-out 1.2s infinite; }
+      .pulse { animation: pulse 2.8s ease-in-out infinite; }
+      @keyframes floatA {
+        0%, 100% { transform: translateY(0px); opacity: 0.45; }
+        50% { transform: translateY(-6px); opacity: 0.95; }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translateY(0px); opacity: 0.35; }
+        50% { transform: translateY(-8px); opacity: 0.88; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.58; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Left dual-color P3R Cyan + P3P Pink speed slashes -->
+  <polygon points="0,10 46,10 18,128 0,128" fill="#0055FF" opacity="0.13"/>
+  <polygon points="15,6 22,6 1,92 0,92" fill="#00D4FF" opacity="0.82"/>
+  <polygon points="24,18 29,18 11,92 6,92" fill="#FF2E78" opacity="0.82"/>
+
+  <!-- Right P3R x P3P Dark Hour HUD block with dual Cyan/Pink entry slashes -->
+  <polygon points="518,8 860,8 860,92 488,92" fill="url(#hudGrad-light)"/>
+  <polygon points="505,8 514,8 484,92 475,92" fill="#38EEFF"/>
+  <polygon points="494,14 501,14 473,92 466,92" fill="#FF2E78"/>
+
+  <!-- Diagonal refraction beams inside HUD -->
+  <polygon points="596,8 634,8 604,92 566,92" fill="#38EEFF" opacity="0.10"/>
+  <polygon points="736,8 764,8 734,92 706,92" fill="#FF75AB" opacity="0.14"/>
+
+  <!-- Interwoven Cyan & Pink floating P3 bubbles -->
+  <g class="bub1">
+    <circle cx="446" cy="26" r="4.2" fill="none" stroke="#00D4FF" stroke-width="1.2"/>
+    <circle cx="444.5" cy="24.5" r="1.1" fill="#38EEFF"/>
+    <circle cx="576" cy="76" r="3.2" fill="none" stroke="#FF75AB" stroke-width="1.1"/>
+  </g>
+  <g class="bub2">
+    <circle cx="460" cy="68" r="2.8" fill="none" stroke="#FF2E78" stroke-width="1.1"/>
+    <circle cx="436" cy="54" r="1.8" fill="#FF75AB"/>
+  </g>
+
+  <!-- Giant P3R x P3P layered display name (Cyan + Pink dual chromatic offset!) -->
+  <text x="38" y="74" class="name-ghost-p">NEMURI</text>
+  <text x="34" y="70" class="name-ghost-b">NEMURI</text>
+  <text x="29" y="66" class="name-main">NEMURI</text>
+
+  <!-- Slanted P3P Vivid Rose-Pink Japanese badge with P3R Cyan left slash! -->
+  <g transform="translate(296, 30)">
+    <polygon points="10,0 134,0 124,28 0,28" fill="#FF2E78"/>
+    <polygon points="10,0 17,0 7,28 0,28" fill="#38EEFF"/>
+    <text x="70" y="18.5" text-anchor="middle" class="jp-tag">影時間 · 眠り</text>
+  </g>
+
+  <!-- Right Moon Phase & 00:00 Dark Hour HUD -->
+  <circle cx="548" cy="48" r="18" fill="#00D4FF" opacity="0.15" class="pulse"/>
+  <path d="M 550 34 A 14 14 0 1 0 560.5 54 A 11.2 11.2 0 1 1 550 34 Z" fill="#38EEFF"/>
+  <circle cx="560" cy="37" r="2" fill="#FF75AB" class="pulse"/>
+
+  <polygon points="585,21 592,21 590,28 583,28" fill="#FF2E78" class="pulse"/>
+  <text x="598" y="28" class="hud-label">DARK HOUR // RELOAD × P3P</text>
+  <text x="584" y="63" class="hud-clock">00:00</text>
+  <line x1="696" y1="36" x2="688" y2="66" stroke="#FF75AB" stroke-width="1.6" opacity="0.85"/>
+  <text x="704" y="47" class="hud-hw">BLACKWELL · SM120</text>
+  <text x="704" y="63" class="hud-hw">ASCEND 910B2 · CANN</text>
+
+  <!-- Full-width slanted subtitle command ribbon (Blue -> Pink gradient!) -->
+  <polygon points="14,100 848,100 836,128 2,128" fill="url(#subBar-light)"/>
+  <polygon points="14,100 22,100 10,128 2,128" fill="#38EEFF"/>
+  <polygon points="24,100 29,100 17,128 12,128" fill="#FF2E78"/>
+  <text x="40" y="118" class="sub-text">LLM INFERENCE SYSTEMS  <tspan class="sep-b">//</tspan>  SPECULATIVE DECODING  <tspan class="sep-p">//</tspan>  LOW-BIT KERNELS</text>
+  <text x="824" y="118" text-anchor="end" class="ver-tag">P3R × P3P</text>
+
+  <!-- Dual Cyan-to-Pink whisper slash -->
+  <rect x="2" y="135" width="358" height="2.4" fill="url(#dualSlash-light)"/>
+  <text x="6" y="156" class="quote">While the world sleeps at 00:00 — accelerating tokens in blue &amp; rose silence.</text>
+</svg>

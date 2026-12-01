@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 198" width="860" height="198" role="img" aria-label="P3R x P3P Skill Arsenal">
+  <defs>
+    <linearGradient id="p3rCard-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061026"/>
+      <stop offset="100%" stop-color="#0D204C"/>
+    </linearGradient>
+    <linearGradient id="p3pCard-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#160B29"/>
+      <stop offset="100%" stop-color="#2B1142"/>
+    </linearGradient>
+    <style>
+      .kicker { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 9px; font-weight: 700; letter-spacing: 1.5px; fill: #FFFFFF; }
+      .card-title { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; font-size: 16px; font-weight: 800; font-style: italic; letter-spacing: 0.4px; fill: #FFFFFF; }
+      .body { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; font-size: 11.3px; font-weight: 400; }
+      .tags { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 9.2px; font-weight: 600; letter-spacing: 0.4px; }
+      .ghost-num { font-family: 'Arial Black', 'Impact', 'Segoe UI Black', ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 72px; font-weight: 900; font-style: italic; opacity: 0.14; }
+    </style>
+  </defs>
+  
+  <g transform="translate(8, 6)">
+    <!-- Interwoven Blue/Pink offset kinetic shadow polygons -->
+    <polygon points="19,8 273,8 259,186 5,186" fill="#0F62FE" opacity="0.30"/>
+    <polygon points="14,4 268,4 254,182 0,182" fill="#FF3B85" opacity="0.20"/>
+
+    <!-- Main razor-sharp slanted Persona Skill Card -->
+    <polygon points="14,0 266,0 252,178 0,178" fill="url(#p3rCard-dark)" stroke="#0F62FE" stroke-width="1.2"/>
+
+    <!-- Diagonal underwater refraction light beam -->
+    <polygon points="178,0 218,0 184,178 144,178" fill="#6DF4FF" opacity="0.065"/>
+
+    <!-- Interwoven dual-tone left slash edge (primary + thin counterpoint tick) -->
+    <polygon points="14,0 21,0 7,178 0,178" fill="#6DF4FF"/>
+    <polygon points="22,0 25,0 19,74 16,74" fill="#FF3B85" opacity="0.88"/>
+
+    <!-- Giant P3 ghost italic numeral watermark -->
+    <text x="236" y="166" text-anchor="end" class="ghost-num" fill="#6DF4FF">01</text>
+
+    <!-- Slanted top kicker badge -->
+    <polygon points="30,16 178,16 172,34 24,34" fill="#0F62FE" opacity="0.95"/>
+    <text x="34" y="28.5" class="kicker">SKILL 01 // DECODE</text>
+
+    <!-- Title & underline slash -->
+    <text x="28" y="62" class="card-title">Speculative Decoding</text>
+    <polygon points="28,70 112,70 109,72.5 25,72.5" fill="#6DF4FF" opacity="0.9"/>
+    <polygon points="116,70 144,70 141,72.5 113,72.5" fill="#FF3B85" opacity="0.9"/>
+
+    <text x="24" y="92" class="body" fill="#C8DFFF">Draft model training &amp; dynamic</text>
+    <text x="22" y="110" class="body" fill="#C8DFFF">verification budgeting with paired</text>
+    <text x="20" y="128" class="body" fill="#C8DFFF">radix prefix caching in SGLang.</text>
+
+    <!-- Bottom slanted footer -->
+    <line x1="18" y1="145" x2="240" y2="145" stroke="#2EEBFF" stroke-opacity="0.28" stroke-width="1"/>
+    <text x="18" y="164" class="tags" fill="#6DF4FF">DeepSpec · DSpark · CUDA Graph</text>
+  </g>
+  <g transform="translate(298, 6)">
+    <!-- Interwoven Blue/Pink offset kinetic shadow polygons -->
+    <polygon points="19,8 273,8 259,186 5,186" fill="#FF3B85" opacity="0.30"/>
+    <polygon points="14,4 268,4 254,182 0,182" fill="#2EEBFF" opacity="0.20"/>
+
+    <!-- Main razor-sharp slanted Persona Skill Card -->
+    <polygon points="14,0 266,0 252,178 0,178" fill="url(#p3pCard-dark)" stroke="#FF3B85" stroke-width="1.2"/>
+
+    <!-- Diagonal underwater refraction light beam -->
+    <polygon points="178,0 218,0 184,178 144,178" fill="#FF85B8" opacity="0.065"/>
+
+    <!-- Interwoven dual-tone left slash edge (primary + thin counterpoint tick) -->
+    <polygon points="14,0 21,0 7,178 0,178" fill="#FF3B85"/>
+    <polygon points="22,0 25,0 19,74 16,74" fill="#6DF4FF" opacity="0.88"/>
+
+    <!-- Giant P3 ghost italic numeral watermark -->
+    <text x="236" y="166" text-anchor="end" class="ghost-num" fill="#FF85B8">02</text>
+
+    <!-- Slanted top kicker badge -->
+    <polygon points="30,16 178,16 172,34 24,34" fill="#FF3B85" opacity="0.95"/>
+    <text x="34" y="28.5" class="kicker">SKILL 02 // KERNEL</text>
+
+    <!-- Title & underline slash -->
+    <text x="28" y="62" class="card-title">Low-Bit Kernels</text>
+    <polygon points="28,70 112,70 109,72.5 25,72.5" fill="#FF3B85" opacity="0.9"/>
+    <polygon points="116,70 144,70 141,72.5 113,72.5" fill="#6DF4FF" opacity="0.9"/>
+
+    <text x="24" y="92" class="body" fill="#FFD9EA">Small-M decode MLP quantization</text>
+    <text x="22" y="110" class="body" fill="#FFD9EA">&amp; structured pruning validation on</text>
+    <text x="20" y="128" class="body" fill="#FFD9EA">NVIDIA Blackwell SM120 GPUs.</text>
+
+    <!-- Bottom slanted footer -->
+    <line x1="18" y1="145" x2="240" y2="145" stroke="#FF85B8" stroke-opacity="0.28" stroke-width="1"/>
+    <text x="18" y="164" class="tags" fill="#FF85B8">CUTLASS NVFP4 · cuBLASLt</text>
+  </g>
+  <g transform="translate(588, 6)">
+    <!-- Interwoven Blue/Pink offset kinetic shadow polygons -->
+    <polygon points="19,8 273,8 259,186 5,186" fill="#0F62FE" opacity="0.30"/>
+    <polygon points="14,4 268,4 254,182 0,182" fill="#FF3B85" opacity="0.20"/>
+
+    <!-- Main razor-sharp slanted Persona Skill Card -->
+    <polygon points="14,0 266,0 252,178 0,178" fill="url(#p3rCard-dark)" stroke="#0F62FE" stroke-width="1.2"/>
+
+    <!-- Diagonal underwater refraction light beam -->
+    <polygon points="178,0 218,0 184,178 144,178" fill="#6DF4FF" opacity="0.065"/>
+
+    <!-- Interwoven dual-tone left slash edge (primary + thin counterpoint tick) -->
+    <polygon points="14,0 21,0 7,178 0,178" fill="#6DF4FF"/>
+    <polygon points="22,0 25,0 19,74 16,74" fill="#FF3B85" opacity="0.88"/>
+
+    <!-- Giant P3 ghost italic numeral watermark -->
+    <text x="236" y="166" text-anchor="end" class="ghost-num" fill="#6DF4FF">03</text>
+
+    <!-- Slanted top kicker badge -->
+    <polygon points="30,16 178,16 172,34 24,34" fill="#0F62FE" opacity="0.95"/>
+    <text x="34" y="28.5" class="kicker">SKILL 03 // NPU</text>
+
+    <!-- Title & underline slash -->
+    <text x="28" y="62" class="card-title">Ascend &amp; vLLM</text>
+    <polygon points="28,70 112,70 109,72.5 25,72.5" fill="#6DF4FF" opacity="0.9"/>
+    <polygon points="116,70 144,70 141,72.5 113,72.5" fill="#FF3B85" opacity="0.9"/>
+
+    <text x="24" y="92" class="body" fill="#C8DFFF">Gated DeltaNet localization &amp;</text>
+    <text x="22" y="110" class="body" fill="#C8DFFF">zero-copy Triton / AscendC paths</text>
+    <text x="20" y="128" class="body" fill="#C8DFFF">for Huawei Ascend 910B2.</text>
+
+    <!-- Bottom slanted footer -->
+    <line x1="18" y1="145" x2="240" y2="145" stroke="#FF85B8" stroke-opacity="0.28" stroke-width="1"/>
+    <text x="18" y="164" class="tags" fill="#6DF4FF">vLLM-Ascend · CANN · AclGraph</text>
+  </g>
+</svg>
